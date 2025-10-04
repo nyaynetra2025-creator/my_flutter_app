@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686675626563",
+    "project_id": "nyaynetra-2cce2",
+    "storage_bucket": "nyaynetra-2cce2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686675626563:android:1be72e4890976e2c71a2f6",
+        "android_client_info": {
+          "package_name": "com.nyaynetra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwS8CdjtZIaPAhDGl6JIGGA0eTGvs8RLQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
