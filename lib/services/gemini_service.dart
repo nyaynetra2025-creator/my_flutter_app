@@ -5,7 +5,7 @@ import 'package:nyaynetra/config/env.dart';
 class GeminiService {
   static const String _baseUrl =
       'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent';
-  static const String _apiKey = 'AIzaSyAzTAegVhlarqx-eDOhrt009vtD29vJ0Pg';
+  static const String _apiKey = '';
 
   static Future<String> sendMessage(String message) async {
     try {
